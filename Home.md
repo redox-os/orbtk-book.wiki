@@ -1,41 +1,41 @@
-# Wiki: OrbTK-Book
+[<img src="img/orbtk_planet.svg" width="720"/>](img/orbtk_planet.svg)
 
 <p align="center">
   <span>English</span> |
-  <a href="Home_de_DE">German</a>
+  <a href="Home_de_DE">German</a> |
   <a href="Home_fr_FR">French</a> |
-  <a href="Home_es_ES">Spanish</a> |
+  <a href="Home_es_ES">Spanish</a>
 </p>
 
-## About
+# The OrbTk-Book wiki
 
-OrbTK-Book is free software, written to support the OrbTK community
+OrbTk-Book is free software, written to support the OrbTk community
 with an up to date introduction to the "The Orbital Widget
 Toolkit". It is published as free source, which you can find at github
-([**OrbTK-Book**][OrbTK_Book]).  It is inteded that you are free to
+([**OrbTk-Book**][OrbTk_Book]).  It is inteded that you are free to
 rendere the code yourself for offline usage via [**mdBook**][mdbook].
-Please refere to the documentation in [**README**][OrbTK_Book_Build] that
+Please refere to the documentation in [**README**][OrbTk_Book_Build] that
 describes this process.
 
 You can also read the book for free **online**. Please select from the
 following links, that refere to the latest nightly releases.
 
-* [**english variant**][OrbTK_Book_English]
-* [**french variant**][OrbTK_Book_French]
-* [**german variant**][OrbTK_Book_German]
-* [**spanish variant**][OrbTK_Book_Spanish]
+* [**english variant**][OrbTk_Book_English]
+* [**french variant**][OrbTk_Book_French]
+* [**german variant**][OrbTk_Book_German]
+* [**spanish variant**][OrbTk_Book_Spanish]
 
 <!-- * Book ([spanish][./book/html/print.html]) -->
 
 [mdBook]: https://github.com/rust-lang-nursery/mdBook
-[OrbTK_Book]: https://github.com/redox-os/Orbtk-Book
-[OrbTK_Book_English]: https://github.com/redox-os/Orbtk-Book/wiki/book-en/html/print.html]
-[OrbTK_Book_French]: https://github.com/redox-os/Orbtk-Book/wiki/book-fr/html/print.html]
-[OrbTK_Book_German]: https://github.com/redox-os/Orbtk-Book/wiki/book-de/html/print.html]
-[OrbTK_Book_Spanish]: https://github.com/redox-os/Orbtk-Book/wiki/book-es/html/print.html]
-[OrbTK_Book_Build]: https://github.com/redox-os/Orbtk-Book/#building-the-book
+[OrbTk_Book]: https://github.com/redox-os/Orbtk-Book
+[OrbTk_Book_Build]: https://github.com/redox-os/Orbtk-Book/#building-the-book
+[OrbTk_Book_English]: https://github.com/redox-os/Orbtk-Book/wiki/book/en/html/index.html]
+[OrbTk_Book_German]: https://github.com/redox-os/Orbtk-Book/wiki/book/de/html/index.html]
+[OrbTk_Book_French]: https://github.com/redox-os/Orbtk-Book/wiki/book/fr/html/index.html]
+[OrbTk_Book_Spanish]: https://github.com/redox-os/Orbtk-Book/wiki/book/es/html/index.html]
 
-## License
+# License
 
 <!-- License source -->
 [Logo-CC_BY]: https://i.creativecommons.org/l/by/4.0/88x31.png "Creative Common Logo"
