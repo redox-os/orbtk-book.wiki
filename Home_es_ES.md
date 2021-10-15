@@ -29,7 +29,7 @@ seleccione uno de los siguientes enlaces, que hacen referencia a las
 [mdBook]: https://github.com/rust-lang-nursery/mdBook
 [OrbTk_Book]: https://github.com/redox-os/Orbtk-Book
 [OrbTk_Book_Build]: https://github.com/redox-os/Orbtk-Book/#building-the-book
-[OrbTk_Book_English]: https://rzerres.github.io/orbtk-book/books/en/html/index.html
+[OrbTk_Book_English]: https://doc.redox-os.org/orbtk-book/index.html
 [OrbTk_Book_German]: https://rzerres.github.io/orbtk-book/books/de/html/index.html
 [OrbTk_Book_French]: https://rzerres.github.io/orbtk-book/books/fr/html/index.html
 [OrbTk_Book_Spanish]: https://rzerres.github.io/orbtk-book/books/es/html/index.html
