@@ -45,4 +45,4 @@ Cet ouvrage est placé sous licence [Creative Common License 4.0][License-CC_BY]
 
 ![Creative Common Logo][Logo-CC_BY]
 
-© 2021 Ralf Zerres
+© 2021-2022 Ralf Zerres
